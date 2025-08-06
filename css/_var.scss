@@ -1,0 +1,78 @@
+$padding-default: 12px 16px;
+$radius: 10px;
+$primary: #c50000;
+$primary-light: #DE1919;
+$primary-dark: #8E1010;
+$secondary: #F8F6F0;
+$secondary-dark: #d5ccb2;
+$tertiary: #E5BA12;
+$succes: #0cb90c;
+$error: #df0f0f;
+$black: #000;
+$white: #fff;
+$dark: #1e1e1e;
+$light: #f8f9fa;
+// box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+$shadow-secondary: 0 0px 4px rgba(248, 246, 240, 0.35); 
+$shadow-primary: 0px 20px 30px -10px rgba(197, 0, 0, 0.5); 
+
+
+$colori: (
+    "primary": $primary,
+    "primary-dark": $primary-dark, 
+    "secondary": $secondary,
+    "tertiary": $tertiary,
+    "success": $succes,
+    "error": $error,
+    "black": $black, 
+    "white": $white,
+);
+
+@each $k, $v in $colori {
+    .bg-#{$k} {
+        background-color: $v;
+    }
+
+    .text-#{$k} {
+        color: $v;
+    }
+
+    .border-#{$k} {
+        border: 1px solid $v;
+    }
+
+    .shadow-#{$k} {
+        box-shadow: 0 0 4px $v;
+    }
+}
+
+
+$peso-testo: (
+    "light": 400,
+    "normal": 500,
+    "medium": 600,
+    "semibold": 700,
+    "bold": 800,
+);
+
+@each $k, $v in $peso-testo {
+    .fw-#{$k} {
+        font-weight: $v;
+    }
+} 
+
+
+$font-size: (
+    "1": 1rem * 3.5,
+    "2": 1rem * 3,
+    "3": 1rem * 2.5,
+    "4": 1rem * 2,
+    "5": 1rem * 1.5,
+    "6": 1rem * 1.25,
+);
+
+@each $k, $v in $font-size {
+    .fs-#{$k} {
+        font-size: $v;
+    }
+} 
